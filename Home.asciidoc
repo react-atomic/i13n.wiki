@@ -5,8 +5,10 @@ toc::[]
 = I13N
 
 == Spec and News
+
 === W3C Reporting API
 https://www.w3.org/TR/reporting/
+
 === Firefox
 * Changing Our Approach to Anti-tracking
 ** https://blog.mozilla.org/futurereleases/2018/08/30/changing-our-approach-to-anti-tracking/
