@@ -13,6 +13,9 @@ https://www.w3.org/TR/reporting/
 * Changing Our Approach to Anti-tracking
 ** https://blog.mozilla.org/futurereleases/2018/08/30/changing-our-approach-to-anti-tracking/
 
+=== why script error?
+* https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onerror#Notes
+* https://scotch.io/bar-talk/what-the-heck-is-script-error
 
 == Tools
 === HTML decode
