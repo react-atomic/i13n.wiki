@@ -4,6 +4,10 @@ toc::[]
 
 = I13N
 
+== Spec
+=== W3C Reporting API
+https://www.w3.org/TR/reporting/
+
 == Tools
 === HTML decode
 https://www.url-encode-decode.com/
