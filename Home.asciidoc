@@ -1,0 +1,9 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+= I13N
+
+== Tools
+=== HTML decode
+https://www.url-encode-decode.com/
