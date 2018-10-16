@@ -20,3 +20,6 @@ https://www.w3.org/TR/reporting/
 == Tools
 === HTML decode
 https://www.url-encode-decode.com/
+
+=== JSON view
+https://codebeautify.org/jsonviewer
