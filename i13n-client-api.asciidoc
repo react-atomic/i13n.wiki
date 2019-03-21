@@ -3,10 +3,13 @@
 toc::[]
 
 = Send View Beacon With Content Group xxx
+
+* Live demo: https://jsfiddle.net/sx8fjLyb/
+
 ```
-<script src="http://usergram-cdn.omniscientai.com/tag-app.js">
 <script>
  window.i13nData = {
+    tagId: 'test',
     tag: {
       gtag: {
         enabled: true,
@@ -18,4 +21,5 @@ toc::[]
     }
 };
 </script>
+<script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
 ```
