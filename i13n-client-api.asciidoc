@@ -26,6 +26,9 @@ toc::[]
 ```
 
 = Send Action Beacon
+
+* Live demo: https://jsfiddle.net/jy0q17mf/
+
 ```html
 <script>
  window.i13nData = {
