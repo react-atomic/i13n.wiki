@@ -5,6 +5,7 @@ toc::[]
 = Send View Beacon With Content Group xxx
 
 * Live demo: https://jsfiddle.net/sx8fjLyb/
+* Content Group: https://developers.google.com/analytics/devguides/collection/protocol/v1/parameters#cg_
 
 ```
 <script>
@@ -23,3 +24,5 @@ toc::[]
 </script>
 <script async src="https://usergram-cdn.omniscientai.com/tag-app.js"></script>
 ```
+
+= Send Action Beacon
