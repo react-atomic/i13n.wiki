@@ -1,3 +1,21 @@
 :toc:
 :toc-placement!:
 toc::[]
+
+= Send View Beacon With Content Group xxx
+```
+<script src="http://usergram-cdn.omniscientai.com/tag-app.js">
+<script>
+ window.i13nData = {
+    tag: {
+      gtag: {
+        enabled: true,
+        downstreams: ['mp']
+      },
+    },
+    i13nPage: {
+      p: 'home' 
+    }
+};
+</script>
+```
